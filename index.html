@@ -1158,6 +1158,32 @@ form textarea:focus {
     }
   </style>
 
+
+  <style id="cta-consistency">
+    /* Consistent action colours and responsive header controls */
+    a.btn.cta-discovery, a.btn.cta-discovery:hover {
+      background: #D4AF37 !important; color: #132337 !important; border: 1px solid #D4AF37 !important;
+      box-shadow: 0 14px 30px rgba(212,175,55,.22) !important;
+    }
+    a.btn.cta-audit, a.btn.cta-audit:hover, a.btn.cta-blueprint, a.btn.cta-blueprint:hover {
+      background: #002147 !important; color: #FFFFFF !important; border: 1px solid #D4AF37 !important;
+      box-shadow: none !important;
+    }
+    .site-header .nav { flex-wrap: wrap; }
+    .site-header .nav-actions { flex-wrap: wrap; align-items: center; gap: 8px; }
+    .site-header .nav-actions .btn { min-height:44px; padding: 0 13px; font-size:13px; white-space:nowrap; text-align:center; }
+    @media (max-width: 1250px) {
+      .site-header .nav { padding:10px 0; gap:10px; }
+      .site-header .nav-links { order:3; width:100%; justify-content:center; flex-wrap:wrap; gap:12px; }
+    }
+    @media (max-width: 650px) {
+      .site-header { position:relative; }
+      .site-header .nav { justify-content:center; }
+      .site-header .nav-actions { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:7px; width:100%; }
+      .site-header .nav-actions .btn { white-space:normal; padding:9px 7px; }
+      .site-header .nav-actions .cta-blueprint { grid-column:1 / -1; grid-row:2; }
+    }
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -1174,8 +1200,9 @@ form textarea:focus {
         <a href="#contact">Contact</a>
       </nav>
       <div class="nav-actions">
-        <a class="btn btn-secondary" href="https://calendly.com/robnorrisdiscoverycall/tennis-growth-income-blueprint-discovery-call" target="_blank" rel="noopener">Book Discovery Call</a>
-        <a class="btn btn-primary" href="#audit-enquiry">Apply for Audit</a></div>
+        <a class="btn btn-primary cta-discovery" href="https://calendly.com/robnorrisdiscoverycall/tennis-growth-income-blueprint-discovery-call" target="_blank" rel="noopener">Book a Discovery Call</a>
+        <a class="btn btn-secondary cta-blueprint" href="/blueprint/">Download Free Blueprint</a>
+        <a class="btn btn-secondary cta-audit" href="#audit-enquiry">Apply for Audit</a></div>
     </div>
   </header>
 
@@ -1194,8 +1221,8 @@ form textarea:focus {
           </div>
 
           <div class="hero-cta">
-            <a class="btn btn-primary" href="https://calendly.com/robnorrisdiscoverycall/tennis-growth-income-blueprint-discovery-call" target="_blank" rel="noopener">Book Discovery Call</a>
-            <a class="btn btn-secondary" href="/blueprint/">Download the Free Blueprint</a></div>
+            <a class="btn btn-primary cta-discovery" href="https://calendly.com/robnorrisdiscoverycall/tennis-growth-income-blueprint-discovery-call" target="_blank" rel="noopener">Book a Discovery Call</a>
+            <a class="btn btn-secondary cta-blueprint" href="/blueprint/">Download the Free Blueprint</a></div>
           <div class="hero-note">Identify missed opportunities, improve retention, strengthen your offer, and make better business decisions with an experienced outside view.</div></div>
 
         <div class="hero-visual">
@@ -1303,7 +1330,7 @@ form textarea:focus {
             <div class="check-item"><div class="tick">✓</div><div>Commercial priorities and best next action</div></div>
           </div>
           <div style="margin-top:24px; display:flex; gap:12px; flex-wrap:wrap;">
-            <a class="btn btn-primary" href="https://calendly.com/robnorrisdiscoverycall/tennis-growth-income-blueprint-discovery-call" target="_blank" rel="noopener">Book Your Discovery Call</a></div>
+            <a class="btn btn-primary cta-discovery" href="https://calendly.com/robnorrisdiscoverycall/tennis-growth-income-blueprint-discovery-call" target="_blank" rel="noopener">Book a Discovery Call</a></div>
         </div>
         <div class="audit-panel">
           <div class="kicker">Value</div>
@@ -1340,7 +1367,7 @@ form textarea:focus {
             <p class="intro" style="margin:0 0 12px; color:var(--gold-2); font-size:15px;">Secure payment via Stripe</p>
             <p class="intro">Designed for tennis businesses that want more than ideas and need clear, commercially useful direction.</p>
             <div style="margin-top:24px; display:flex; gap:12px; flex-wrap:wrap;">
-              <a class="btn btn-primary" href="#audit-enquiry">Apply for the Premium Audit</a></div>
+              <a class="btn btn-secondary cta-audit" href="#audit-enquiry">Apply for the Premium Audit</a></div>
           </div>
           <div class="audit-panel dark">
             <div class="kicker">What Is Included</div>
@@ -1543,8 +1570,8 @@ form textarea:focus {
             <h3>Ready to Strengthen Participation, Retention, and Growth Before Drift Costs More?</h3>
             <p>Start with a discovery call or apply directly for the premium audit. A clear outside view often reveals the commercial opportunities that day-to-day operations keep hidden.</p></div>
           <div class="final-actions">
-            <a class="btn btn-primary" href="https://calendly.com/robnorrisdiscoverycall/tennis-growth-income-blueprint-discovery-call" target="_blank" rel="noopener">Book Discovery Call</a>
-            <a class="btn btn-secondary" href="#audit-enquiry">Apply for Audit</a></div>
+            <a class="btn btn-primary cta-discovery" href="https://calendly.com/robnorrisdiscoverycall/tennis-growth-income-blueprint-discovery-call" target="_blank" rel="noopener">Book a Discovery Call</a>
+            <a class="btn btn-secondary cta-audit" href="#audit-enquiry">Apply for Audit</a></div>
         </div>
 
         <div class="section-head" style="margin:56px 0 0; max-width:800px;">
