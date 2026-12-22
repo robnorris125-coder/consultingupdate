@@ -482,7 +482,7 @@
       .stats { grid-template-columns: repeat(2, 1fr); }
       .grid-3, .steps, .quote-grid { grid-template-columns: 1fr; }
       .grid-4 { grid-template-columns: repeat(2, 1fr); }
-      .hero-visual { order: -1; }
+      .hero-visual { order: 0; }
       .image-shell { min-height: 520px; }
     }
     @media (max-width: 860px) {
@@ -1183,6 +1183,8 @@ form textarea:focus {
       .site-header .nav-actions .btn { white-space:normal; padding:9px 7px; }
       .site-header .nav-actions .cta-blueprint { grid-column:1 / -1; grid-row:2; }
     }
+    @media(max-width:1080px){.hero-visual{order:0!important}.hero-grid{gap:28px}.hero{padding-top:40px}.image-shell{min-height:0;max-height:540px}.image-shell img{height:100%;max-height:540px;display:block;object-fit:cover}}
+    @media(max-width:650px){.site-header .nav{padding:8px 0;gap:8px}.site-header .nav-links{gap:9px;font-size:12px;line-height:1.3}.site-header .nav-actions .btn{font-size:11.5px;min-height:40px;padding:5px 3px}.site-header .nav-actions{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.site-header .nav-actions .cta-blueprint{grid-column:auto;grid-row:auto}.hero{padding:28px 0 40px}.hero h1{font-size:clamp(35px,9vw,52px);line-height:1.04}.hero p.lead{font-size:17px;margin-bottom:16px}.proof-row{margin:22px 0 0;gap:8px}.proof-card{padding:12px}.section{padding:48px 0}.hero-visual .image-shell{max-height:390px}.hero-visual img{max-height:390px}.overlay-card{left:12px;right:12px;bottom:12px;padding:12px}.overlay-card p{font-size:13px}}
   </style>
 </head>
 <body>
@@ -1212,18 +1214,16 @@ form textarea:focus {
         <div>
           <div class="eyebrow">Independent tennis business consultancy</div>
           <h1 class="serif">Spot the opportunities your tennis business is missing.</h1>
-          <p class="lead">Helping coaches, clubs, academies and tennis business operators strengthen participation, improve retention, raise coaching standards and make smarter commercial decisions.</p>
-
-          <div class="proof-row">
-            <div class="proof-card"><strong>30+ years</strong><span>Across tennis, coaching, participation, funding, and business performance.</span></div>
-            <div class="proof-card"><strong>30 to 560+</strong><span>Approximate combined weekly junior and adult participation in around four months.</span></div>
-            <div class="proof-card"><strong>5,500+ member club</strong><span>Hands-on operational leadership in a large tennis and health club setting.</span></div>
-          </div>
+          <p class="lead">Practical advice for tennis coaches, clubs and businesses: fill quiet sessions, keep players coming back and make your programme more commercially sustainable.</p>
 
           <div class="hero-cta">
             <a class="btn btn-primary cta-discovery" href="https://calendly.com/robnorrisdiscoverycall/tennis-growth-income-blueprint-discovery-call" target="_blank" rel="noopener">Book a Discovery Call</a>
             <a class="btn btn-secondary cta-blueprint" href="/blueprint/">Download the Free Blueprint</a></div>
-          <div class="hero-note">Identify missed opportunities, improve retention, strengthen your offer, and make better business decisions with an experienced outside view.</div></div>
+          <div class="proof-row">
+            <div class="proof-card"><strong>30+ years</strong><span>Across tennis, coaching, participation, funding, and business performance.</span></div>
+            <div class="proof-card"><strong>30 to 560+</strong><span>Approximate combined weekly junior and adult participation in around four months.</span></div>
+            <div class="proof-card"><strong>5,500+ member club</strong><span>Hands-on operational leadership in a large tennis and health club setting.</span></div>
+          </div></div>
 
         <div class="hero-visual">
           <div class="image-shell">
@@ -1237,45 +1237,16 @@ form textarea:focus {
     </section>
 
     <section class="section alt" id="who-it-helps">
-      <div class="container">
-        <div class="section-head">
-          <div class="kicker">Who It Helps</div>
-          <h2>Built for the People Responsible for Standards, Participation, and Growth</h2>
-          <p>Whether you run a club, lead a programme, coach players, or oversee commercial decisions, the right outside perspective makes it easier to see where performance, value, and growth are being held back.</p></div>
-        <div class="grid-3">
-          <article class="card">
-            <h3>Tennis Coaches</h3>
-            <p>Improve pricing, retention, package value, and programme structure.</p>
-          </article>
-          <article class="card">
-            <h3>Clubs &amp; Committees</h3>
-            <p>Get an outside commercial perspective on what may be limiting growth or member value.</p>
-          </article>
-          <article class="card">
-            <h3>Club Managers &amp; Leaders</h3>
-            <p>Strengthen decision-making, improve performance, and create a clearer commercial direction.</p>
-          </article>
-          <article class="card">
-            <h3>Academies &amp; Programme Directors</h3>
-            <p>Review pathways, pricing, staffing, and long-term growth opportunities.</p>
-          </article>
-          <article class="card">
-            <h3>Venue Operators</h3>
-            <p>Increase utilisation, sharpen the customer journey, and unlock missed value.</p>
-          </article>
-          <article class="card">
-            <h3>Tennis Business Owners</h3>
-            <p>Bring structure to growth decisions and tighten the commercial foundations of the business.</p>
-          </article></div>
-      </div>
-    </section>
-
+<div class="container"><div class="section-head"><div class="kicker">Who It Helps</div><h2>For the people growing the game</h2><p>If your programme is busy but growth feels harder than it should, a fresh perspective can reveal what is being missed.</p></div>
+<div class="grid-3"><article class="card"><h3>Coaches &amp; head coaches</h3><p>Make underfilled groups worthwhile, convert tasters into regular players and build a clear progression pathway.</p></article>
+<article class="card"><h3>Clubs, committees &amp; managers</h3><p>Improve member experience, use quiet court hours better and grow participation without compromising access.</p></article>
+<article class="card"><h3>Academies &amp; commercial operators</h3><p>Strengthen coach performance, retention and the customer journey while protecting quality and profit.</p></article></div></div></section>
     <section class="section" id="problems">
       <div class="container">
         <div class="section-head">
           <div class="kicker">What This Helps Improve</div>
-          <h2>Where Performance, Retention, and Revenue Commonly Start to Drift</h2>
-          <p>The biggest issues are not always obvious when you are close to the day-to-day operation. Membership can plateau. Coaches can underperform. Revenue can become fragile. This work is designed to uncover the gaps in structure, standards, retention, and commercial performance that often sit in plain sight.</p></div>
+          <h2>Recognise the warning signs</h2>
+          <p>The clues are often already in your timetable, booking data and conversations with players. The challenge is knowing what to do next.</p></div>
         <div class="grid-3">
           <article class="card">
             <h3>Membership and Revenue Pressure</h3>
@@ -1296,23 +1267,23 @@ form textarea:focus {
       <div class="container">
         <div class="section-head">
           <div class="kicker">How It Works</div>
-          <h2>A Clear Path to Stronger Performance and Growth</h2>
-          <p>Designed to move from initial clarity into focused action, without confusion, friction, or wasted time.</p></div>
+          <h2>Three ways to move forward</h2>
+          <p>Choose the starting point that suits you. There is no obligation to move on to a paid service.</p></div>
         <div class="steps">
           <article class="step">
             <div class="step-num">1</div>
-            <h3>Book the discovery call</h3>
-            <p>Start with a focused conversation about your current position, your challenges, and what you want to improve.</p>
+            <h3><a href="/blueprint/">Get the free Blueprint</a></h3>
+            <p>Find ideas, two real case studies and a five-minute health check to help you identify an opportunity.</p>
           </article>
           <article class="step">
             <div class="step-num">2</div>
-            <h3>Get an experienced outside view</h3>
-            <p>Identify likely blind spots, commercial pressure points, and the areas most worth exploring further.</p>
+            <h3>Book a discovery call</h3>
+            <p>Talk through your circumstances and priorities with Rob, without obligation.</p>
           </article>
           <article class="step">
             <div class="step-num">3</div>
-            <h3>Move into the premium audit</h3>
-            <p>Receive a deeper review, practical recommendations, and a prioritised plan for improvement.</p>
+            <h3>Apply for the Premium Audit</h3>
+            <p>If appropriate, receive a deeper review and prioritised practical recommendations, with the scope agreed first.</p>
           </article></div>
       </div>
     </section>
@@ -1356,15 +1327,9 @@ form textarea:focus {
         <div class="price-card">
           <div class="audit-panel dark">
             <div class="kicker">Investment</div>
-            <div class="price serif" id="displayPrice">£495</div>
-            <p class="intro" style="margin-bottom:14px;">Select your preferred currency below before continuing to payment.</p>
-            <div class="currency-row" id="currencyChips">
-              <button class="chip active" type="button" data-currency="GBP">GBP</button>
-              <button class="chip" type="button" data-currency="USD">USD</button>
-              <button class="chip" type="button" data-currency="EUR">EUR</button>
-              <button class="chip" type="button" data-currency="AUD">AUD</button></div>
-            <p class="intro" id="selectedCurrencySummary" style="margin:0 0 12px; color:var(--soft); font-size:15px;">Selected currency: GBP • Investment: £495</p>
-            <p class="intro" style="margin:0 0 12px; color:var(--gold-2); font-size:15px;">Secure payment via Stripe</p>
+            <div class="price serif">£495</div>
+            <p class="intro" style="margin-bottom:14px;">UK audit fee. USD ($495), EUR (€495) and AUD (A$495) options are also available. Rob confirms the scope, fee and appropriate payment link with you after reviewing your application.</p>
+            <p class="intro" style="color:var(--gold-2);font-size:15px;">Apply first. No payment is taken when you apply.</p>
             <p class="intro">Designed for tennis businesses that want more than ideas and need clear, commercially useful direction.</p>
             <div style="margin-top:24px; display:flex; gap:12px; flex-wrap:wrap;">
               <a class="btn btn-secondary cta-audit" href="#audit-enquiry">Apply for Premium Audit</a></div>
@@ -1406,91 +1371,9 @@ form textarea:focus {
     </section>
 
     <section class="section dark" id="audit-enquiry">
-      <div class="container">
-        <div class="section-head">
-          <div class="kicker">Audit Application</div>
-          <h2>Apply for the Premium Audit</h2>
-          <p>Complete the form below so Rob can review your business, your goals, and the areas you want to improve before payment.</p></div>
-
-        <div class="form-wrap">
-          <div class="form-card">
-            <form id="auditForm">
-              <div class="form-grid">
-                <div class="field">
-                  <label for="name">Your Name</label>
-                  <input id="name" name="name" placeholder="Full name" required /></div>
-                <div class="field">
-                  <label for="email">Email Address *</label>
-                  <input id="email" name="email" type="email" placeholder="your@email.com" required /></div>
-                <div class="field">
-                  <label for="organisation">Club / Business / Organisation</label>
-                  <input id="organisation" name="organisation" placeholder="Organisation name" required /></div>
-                <div class="field">
-                  <label for="role">Your Role</label>
-                  <select id="role" name="role" required>
-                    <option value="">Select your role</option>
-                    <option>Tennis Coach</option>
-                    <option>Committee Member</option>
-                    <option>Club Owner</option>
-                    <option>Club Manager</option>
-                    <option>Head of Tennis</option>
-                    <option>Programme Director</option>
-                    <option>Academy Leader</option>
-                    <option>Venue Operator</option>
-                    <option>Sports Business Owner</option>
-                    <option>Other</option>
-                  </select>
-                  <div style="font-size:12px; color:var(--muted);">Choose the role that best fits your responsibility.</div></div>
-                <div class="field">
-                  <label for="country">Country</label>
-                  <input id="country" name="country" placeholder="Country" required /></div>
-                <div class="field">
-                  <label for="currency">Preferred Currency *</label>
-                  <select id="currency" name="currency" required>
-                    <option value="">Select currency</option>
-                    <option value="GBP">GBP (£495)</option>
-                    <option value="USD">USD ($495)</option>
-                    <option value="EUR">EUR (€495)</option>
-                    <option value="AUD">AUD (A$495)</option>
-                  </select>
-                  <div style="font-size:12px; color:var(--muted);">Your selected currency decides the Stripe checkout link and displayed amount.</div></div>
-                <div class="field">
-                  <label for="phone">Phone / WhatsApp *</label>
-                  <input id="phone" name="phone" placeholder="Required for audit contact" required /></div>
-                <div class="field full">
-                  <label for="goals">What are you looking to achieve?</label>
-                  <textarea id="goals" name="goals" placeholder="Tell Rob what you want to improve, where things feel stuck, and what outcome you would most like to achieve." required></textarea></div>
-                <div class="field full">
-                  <label for="challenges">Current challenges</label>
-                  <textarea id="challenges" name="challenges" placeholder="Examples: retention, low coaching uptake, weak member value, flat revenue, underused court time, pricing, programming, structure, or growth planning."></textarea></div>
-              </div>
-              <div style="margin-top:18px; display:flex; gap:12px; flex-wrap:wrap;">
-                <button class="btn btn-primary" type="submit">Continue to Audit Payment</button></div>
-              <div class="form-note">Your email address, phone or WhatsApp number, and preferred currency are required before continuing to secure payment.</div>
-              <div class="success-box" id="auditSuccess">
-                <strong>Thank you. Your audit details have been prepared.</strong><br>
-                You will now continue to secure payment to confirm your premium audit. Once payment is successful, your place is confirmed and Rob can begin reviewing your submission.
-              </div>
-            </form></div>
-
-          <div class="form-card">
-            <div class="kicker">What Happens Next</div>
-            <h3 class="serif" style="margin:0 0 10px; font-size:32px; line-height:1.02; font-weight:500;">A Premium Process Should Feel Clear, Confident, and Well Handled</h3>
-            <p style="margin:0; color:var(--muted);">The premium audit should feel clear, credible, and well handled from the very first step.</p>
-            <div class="process-list">
-              <div class="process-step">
-                <strong>1. Complete the audit form</strong>
-                <p>Share who you are, what you are responsible for, and what results you want to improve.</p></div>
-              <div class="process-step">
-                <strong>2. Review your details</strong>
-                <p>Make sure your goals and current challenges are clearly explained so the audit starts with the right context.</p></div>
-              <div class="process-step">
-                <strong>3. Continue to payment</strong>
-                <p>After completing the form and reviewing your details, continue to payment to secure your audit. Once payment is complete, your place is confirmed and Rob can begin reviewing your submission.</p></div>
-            </div></div>
-        </div></div>
-    </section>
-
+<div class="container"><div class="section-head"><div class="kicker">Audit Application</div><h2>Apply for the Premium Audit</h2><p>Tell Rob about your business, your goals and the areas you want to improve.</p></div>
+<div class="form-wrap"><div class="form-card"><h3 class="serif" style="font-size:30px;margin-top:0">Take the first step</h3><p>Complete the short application. Rob will review your details personally and contact you. There is no payment or obligation at this stage.</p><p><a class="btn btn-secondary cta-audit" href="https://docs.google.com/forms/d/e/1FAIpQLSdEiMZLkSuiyg0pbxnQflijS5Z-zI7z5YKQwgGNvgKaXhQ7Hw/viewform" target="_blank" rel="noopener">Apply for Premium Audit ↗</a></p><p class="form-note">The secure Google Form opens in a new tab. Your responses go to Rob's private enquiry register. <a href="/privacy/">Privacy information</a>.</p></div>
+<div class="form-card"><div class="kicker">What happens next</div><h3 class="serif" style="font-size:28px;margin-top:0">A considered approach</h3><div class="check-list"><div class="check-item"><div class="tick">1</div><div>Submit your details and describe your challenge.</div></div><div class="check-item"><div class="tick">2</div><div>Rob reviews suitability and discusses the scope, timing and fee with you.</div></div><div class="check-item"><div class="tick">3</div><div>If you decide to proceed, Rob sends the appropriate secure payment link.</div></div></div></div></div></div></section>
     <section class="section" id="about">
       <div class="container about-grid">
         <div class="about-photo-card">
@@ -1557,8 +1440,8 @@ form textarea:focus {
             <p>No. The audit is suitable for tennis businesses in different markets, with commercially useful thinking that can be applied more broadly.</p>
           </details>
           <details>
-            <summary>What happens after payment?<span>+</span></summary>
-            <p>Once payment is complete, your place is confirmed and Rob begins reviewing your submission and preparing for the next stage of the process.</p>
+            <summary>Do I pay when I apply?<span>+</span></summary>
+            <p>No. Rob reviews your application first and agrees the scope, fee and timing with you. Payment is arranged only if you decide to proceed.</p>
           </details></div>
       </div>
     </section>
@@ -1615,108 +1498,9 @@ form textarea:focus {
       <div class="footer-tagline">Participation, retention, and growth for tennis businesses</div>
     </div>
     <div class="footer-right">
-      <div class="footer-copy">© 2026 Rob Norris Consulting. All rights reserved.</div>
+      <div class="footer-copy">© 2026 Rob Norris Consulting. All rights reserved. · <a href="/privacy/">Privacy information</a></div>
     </div>
   </div>
 </footer>
-
-
-  <script>
-    const stripeLinks = {
-      GBP: 'https://buy.stripe.com/cNi3cwb105Tx89o8SZco003',
-      USD: 'https://buy.stripe.com/5kQ3cwglkgybexMedjco002',
-      EUR: 'https://buy.stripe.com/aFa00kc5495J89ob17co001',
-      AUD: 'https://buy.stripe.com/7sYcN6c543Lp2P4edjco000'
-    };
-
-    const currencyDisplay = {
-      GBP: '£495',
-      USD: '$495',
-      EUR: '€495',
-      AUD: 'A$495'
-    };
-
-    const auditForm = document.getElementById('auditForm');
-    const auditSuccess = document.getElementById('auditSuccess');
-    const displayPrice = document.getElementById('displayPrice');
-    const currencySelect = document.getElementById('currency');
-    const currencyChips = document.querySelectorAll('#currencyChips .chip');
-    const selectedCurrencySummary = document.getElementById('selectedCurrencySummary');
-
-    function setCurrency(currency) {
-      if (!currencyDisplay[currency]) return;
-      displayPrice.textContent = currencyDisplay[currency];
-      if (currencySelect) currencySelect.value = currency;
-      if (selectedCurrencySummary) {
-        selectedCurrencySummary.textContent = `Selected currency: ${currency} • Investment: ${currencyDisplay[currency]}`;
-      }
-      currencyChips.forEach((chip) => {
-        chip.classList.toggle('active', chip.dataset.currency === currency);
-      });
-    }
-
-    currencyChips.forEach((chip) => {
-      chip.addEventListener('click', function() {
-        setCurrency(this.dataset.currency);
-      });
-    });
-
-    if (currencySelect) {
-      currencySelect.addEventListener('change', function() {
-        if (this.value) setCurrency(this.value);
-      });
-    }
-
-    setCurrency('GBP');
-
-    auditForm.addEventListener('submit', function(event) {
-      event.preventDefault();
-
-      const name = document.getElementById('name').value.trim();
-      const email = document.getElementById('email').value.trim();
-      const organisation = document.getElementById('organisation').value.trim();
-      const role = document.getElementById('role').value.trim();
-      const country = document.getElementById('country').value.trim();
-      const currency = document.getElementById('currency').value.trim();
-      const phone = document.getElementById('phone').value.trim();
-      const goals = document.getElementById('goals').value.trim();
-      const challenges = document.getElementById('challenges').value.trim();
-
-      if (!email || !phone || !currency) {
-        alert('Please complete your email address, phone or WhatsApp number, and preferred currency before continuing to payment.');
-        return;
-      }
-
-      const redirectUrl = stripeLinks[currency];
-      if (!redirectUrl) {
-        alert('Please choose a valid currency before continuing.');
-        return;
-      }
-
-      const enquiry = {
-        name,
-        email,
-        organisation,
-        role,
-        country,
-        currency,
-        phone,
-        goals,
-        challenges,
-        submittedAt: new Date().toISOString()
-      };
-
-      try {
-        localStorage.setItem('robnorris_audit_enquiry', JSON.stringify(enquiry));
-      } catch (error) {
-        console.warn('Could not store audit enquiry locally.', error);
-      }
-
-      auditSuccess.style.display = 'block';
-      setTimeout(() => {
-        window.location.href = redirectUrl;
-      }, 850);
-    });
-  </script>
 </body>
 </html>
