@@ -205,3 +205,39 @@ html{scroll-padding-top:120px;scroll-behavior:smooth}
 .pyramid::before{content:"";display:block;width:67%;height:48px;background:#09283b;clip-path:polygon(50% 0,100% 100%,0 100%);margin-bottom:-5px}
 .pyramid-level.p0{border-top-left-radius:0;border-top-right-radius:0}
 @media(max-width:700px){.pyramid::before{height:40px}}
+
+/* Homepage proof and decision support. */
+.growth-hub .hub-case-study{background:#fff;border-top:1px solid #dce5da}
+.case-study-layout{display:grid;grid-template-columns:1.18fr .82fr;align-items:center;gap:56px}
+.case-study-layout h2,.faq-layout h2{line-height:1.14;color:var(--navy);margin:12px 0 18px}
+.case-study-layout p,.faq-layout>div:first-child p{max-width:690px;color:#43585e;line-height:1.65;margin:0 0 16px}
+.case-study-layout .case-lesson{border-left:3px solid #b3985c;padding:4px 0 4px 16px;margin-bottom:0}
+.case-chart{background:#09283b;color:#fff;border-radius:12px;padding:27px 30px}
+.case-kicker{font-size:.9rem;color:#e7c784;font-weight:650;margin-bottom:22px}
+.case-numbers{display:grid;gap:22px}.case-numbers span{display:block;font-size:1rem;color:#e2ebec}
+.case-numbers strong{display:block;font-size:clamp(2.4rem,5vw,3.7rem);line-height:1.15;letter-spacing:-.04em;margin:4px 0 10px;color:#fff}
+.case-track{height:12px;background:#375768;border-radius:8px;overflow:hidden}.case-track i{display:block;height:100%;min-width:5px;background:#e7c784;border-radius:8px}
+.case-chart p{color:#c5d7de;font-size:.9rem;margin:18px 0 0}
+.growth-hub .hub-faq{background:#fff;border-top:1px solid #dce5da}
+.faq-layout{display:grid;grid-template-columns:.75fr 1.25fr;gap:55px;align-items:start}
+.faq-list{border-top:1px solid #d6e1da}.faq-list details{border-bottom:1px solid #d6e1da;padding:0}
+.faq-list summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;color:var(--forest);font-weight:700;cursor:pointer;list-style:none}
+.faq-list summary::-webkit-details-marker{display:none}.faq-list summary::after{content:"+";font-size:1.45rem;font-weight:400}.faq-list details[open] summary::after{content:"−"}
+.faq-list summary:focus-visible{outline:2px solid #b3985c;outline-offset:4px}.faq-list details p{margin:0 0 18px;color:#43585e;line-height:1.65}.faq-list details a{text-decoration:underline;color:var(--forest);font-weight:650}
+@media(max-width:760px){.case-study-layout,.faq-layout{grid-template-columns:1fr;gap:24px}.case-chart{padding:22px}.case-numbers{gap:17px}.faq-list summary{padding:14px 0}.growth-hub .hub-case-study,.growth-hub .hub-faq{padding:38px 0}}
+
+.growth-examples{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.growth-example{display:flex;flex-direction:column;min-width:0;border:1px solid #dce5da;border-radius:12px;overflow:hidden;background:#fff}
+.example-visual{display:flex;flex-direction:column;gap:14px;padding:23px 22px;color:white;min-height:230px;background:#184535}
+.example-visual.coach-example{background:#184535}.example-visual.club-example{background:#09283b}.example-visual.company-example{background:#253e36}
+.example-audience{font-weight:650;font-size:.91rem;line-height:1.25;color:#e7c784;min-height:2.35em}
+.example-visual>strong{font-size:clamp(1.35rem,2.2vw,1.8rem);line-height:1.13;color:#fff}
+.example-steps{display:grid;gap:6px;margin-top:auto}.example-steps span{border:1px solid #91ae9e;padding:5px 9px;border-radius:5px;font-size:.88rem;line-height:1.35}
+.example-steps span:last-child{background:#e7c784;color:#17342b;border-color:#e7c784;font-weight:700}
+.example-metric{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap}.example-metric strong{font-size:clamp(1.8rem,3vw,2.75rem);line-height:1;color:#fff;letter-spacing:-.04em}.example-metric span{font-size:.95rem;color:#c5d7de}
+.mini-growth-bars{display:grid;gap:5px}.mini-growth-bars i{display:block;height:8px;border-radius:5px;background:#e7c784;min-width:6px}
+.example-visual small{font-size:.85rem;line-height:1.35;color:#dce8ec}
+.venue-diagram{display:grid;gap:11px;margin-top:auto;text-align:center}.venue-diagram>span{background:#e7c784;color:#17342b;font-weight:700;padding:6px;border-radius:5px;font-size:.9rem}
+.venue-diagram>div{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}.venue-diagram b{padding:8px 3px;background:#436155;border:1px solid #9bb4a5;border-radius:5px;font-size:.85rem}
+.example-copy{padding:22px;display:flex;flex-direction:column;flex:1;gap:12px}.example-copy h3{color:var(--navy);line-height:1.3;font-size:1.25rem;margin:0}.example-copy p{font-size:1rem;line-height:1.65;color:#43585e;margin:0}.example-copy p:last-child{margin-top:auto;border-top:1px solid #dce5da;padding-top:12px}
+@media(max-width:900px){.growth-examples{grid-template-columns:1fr;max-width:710px;margin:auto}.example-visual{min-height:0}.example-audience{min-height:0}.example-steps,.venue-diagram{max-width:380px}.mini-growth-bars{max-width:380px}}
