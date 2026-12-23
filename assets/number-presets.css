@@ -1,0 +1,6 @@
+.numeric-preset{display:block;width:100%;min-width:0}
+.numeric-backing[hidden],.numeric-preset[hidden]{display:none!important}
+.numeric-backing:not([hidden]){margin-top:7px}
+.numeric-preset:focus-visible,.numeric-backing:focus-visible{outline:3px solid #b68a35;outline-offset:2px}
+
+.preset-currency-note{font-size:.82rem;line-height:1.4;margin:8px 0 0;color:#435960}
